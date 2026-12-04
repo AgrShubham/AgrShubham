@@ -8,7 +8,7 @@
   </a>
 </p>
 
-**Bengaluru, India** • B.Tech CSE '25 (IES, IPS Academy) • Open to Relocation & Remote
+**Indore, India** • B.Tech CSE '25 (IES, IPS Academy) • Open to Relocation & Remote
 
 <p align="center">
   <a href="https://shubham-agrawal-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live_Site-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
@@ -39,103 +39,80 @@
 
 ---
 
-## 🛠️ Featured Engineering Projects
+## 🛠️ Featured Projects
 
-### 1. [KioskDrop Enterprise](https://kioskdrop-enterprise.vercel.app/) — Smart-Locker ITAM, FinOps & Mobile Platform
-> *Autonomous corporate AV hardware triage, 12-bay IoT smart-locker simulator, zero-trust BadUSB defense & Indian Customs FinOps across **Next.js 14** and **React Native / Expo SDK 58**.*
+### 1. [Remote Trackpad & Gamepad Pro](https://github.com/AgrShubham/Remote-trackpad-app) — Wireless PC Controller
+> *Turns an Android phone into a low-latency PC trackpad, Gboard keyboard, 3-layout gamepad, media deck & wireless webcam.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-Remote--trackpad--app-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AgrShubham/Remote-trackpad-app)
+[![Windows Server](https://img.shields.io/badge/Windows_Server-v2.0.0_EXE-0078D4?style=flat-square&logo=windows&logoColor=white)](https://github.com/AgrShubham/Remote-trackpad-app/releases/download/v2.0.0/RemoteMouseServer.exe)
+[![Android App](https://img.shields.io/badge/Android_App-v2.0.0_APK-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/AgrShubham/Remote-trackpad-app/releases/download/v2.0.0/app-release.apk)
+![UDP Latency](https://img.shields.io/badge/UDP_Latency-%3C1ms-10b981?style=flat-square)
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://github.com/AgrShubham/Remote-trackpad-app"><img src="https://raw.githubusercontent.com/AgrShubham/Remote-trackpad-app/main/assets/store_screenshots/02_trackpad.png" width="100%" alt="Precision Trackpad" /></a><br/>
+      <b>Trackpad</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/AgrShubham/Remote-trackpad-app"><img src="https://raw.githubusercontent.com/AgrShubham/Remote-trackpad-app/main/assets/store_screenshots/03_gamepad.png" width="100%" alt="Landscape Console Gamepad" /></a><br/>
+      <b>Gamepad</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/AgrShubham/Remote-trackpad-app"><img src="https://raw.githubusercontent.com/AgrShubham/Remote-trackpad-app/main/assets/store_screenshots/05_keyboard.png" width="100%" alt="Gboard-Ergonomic Keyboard" /></a><br/>
+      <b>Keyboard</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://github.com/AgrShubham/Remote-trackpad-app"><img src="https://raw.githubusercontent.com/AgrShubham/Remote-trackpad-app/main/assets/store_screenshots/04_media.png" width="100%" alt="Studio Media Deck" /></a><br/>
+      <b>Media Deck</b>
+    </td>
+  </tr>
+</table>
+
+- **Sub-Millisecond UDP Control:** Streams cursor & thumbstick input over UDP (`port 5002`) directly to Win32 `SendInput` (`<1ms` LAN latency) with Wi-Fi auto-discovery (`port 5001`).
+- **Matte Monochrome v2.0.0 Suite:** Includes `Show on PC` screen mirroring + `16:9` Virtual Webcam, Gboard-style keyboard, and a standalone Windows tray server (`Python • React Native • TypeScript`).
+
+---
+
+### 2. [KioskDrop Enterprise](https://kioskdrop-enterprise.vercel.app/) — Smart-Locker ITAM & Mobile Platform
+> *Corporate AV smart-locker SaaS & Android companion built with **Next.js 14**, **Expo SDK 58**, **Prisma**, and **SSE**.*
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-2ea44f?style=flat-square&logo=vercel&logoColor=white)](https://kioskdrop-enterprise.vercel.app/)
-[![Web & API Repo](https://img.shields.io/badge/Web_%26_API-kioskdrop--enterprise-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AgrShubham/kioskdrop-enterprise)
-[![Mobile Repo](https://img.shields.io/badge/Mobile_App-kioskdrop--mobile-0284c7?style=flat-square&logo=expo&logoColor=white)](https://github.com/AgrShubham/kioskdrop-mobile)
+[![Web & API](https://img.shields.io/badge/Web_%26_API-kioskdrop--enterprise-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AgrShubham/kioskdrop-enterprise)
+[![Mobile App](https://img.shields.io/badge/Mobile_App-kioskdrop--mobile-0284c7?style=flat-square&logo=expo&logoColor=white)](https://github.com/AgrShubham/kioskdrop-mobile)
 [![Android APK](https://img.shields.io/badge/Android_APK-v1.0.0-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/AgrShubham/kioskdrop-mobile/releases/download/v1.0.0/kioskdrop-enterprise.apk)
-![Tests Passing](https://img.shields.io/badge/Tests-39_Vitest_%2B_24_Jest-10b981?style=flat-square)
+![Tests](https://img.shields.io/badge/Tests-39_Vitest_%2B_24_Jest-10b981?style=flat-square)
 
 ```mermaid
 flowchart LR
-    A["📱 QR / Expo App<br/>(Bearer + SecureStore)"] -->|"Atomic updateMany = 1<br/>(20-Worker Tested)"| B["⚙️ Next.js 14 API<br/>(HMAC PIN + SSE Bus)"]
-    B -->|"Solenoid &amp; VID/PID<br/>(423 Lockout / 409 BadUSB)"| C["🔐 IoT Smart Locker<br/>(12 Bays / Floor)"]
-    B -->|"SHA-256 CustodyLog<br/>+ 44.40% Paise Duty"| D["📊 Admin Command<br/>(FinOps &amp; ERP)"]
+    A["📱 Expo App / QR"] -->|"Atomic Lock + SSE"| B["⚙️ Next.js 14 API"]
+    B -->|"HMAC PIN &amp; BadUSB Guard"| C["🔐 12-Bay Smart Locker"]
+    B -->|"CustodyLog &amp; Customs FinOps"| D["📊 Admin Dashboard"]
 ```
 
-- **Race-Safe Reservations & Live Telemetry:** Conditional `prisma.lockerCompartment.updateMany` (`count === 1`) verified under a **20-worker parallel race test**; live `/api/telemetry/stream` SSE sync across web dashboards and Android (`react-native-sse` + Zod).
-- **Zero-Trust Hardware & Audit Security:** Salted HMAC-SHA256 OTP comparison (`crypto.timingSafeEqual`), 5-fail lockout (`HTTP 423`), foreign VID/PID BadUSB quarantine (`HTTP 409`), and immutable SHA-256 hash-chained `CustodyLog`.
-- **Indian Customs Duty & FinOps ERP:** Zero-drift integer-paise duty calculator (`44.40%` BCD/SWS/IGST), RBAC Zaggle/Happay card reconciliation (`SAP`, `Oracle`, `Zoho` adapters), ServiceNow/Zendesk webhook replay, and **39/39 Vitest + 24/24 Jest** passing tests.
+- **Race-Safe & Real-Time:** Atomic locker reservations (verified under a 20-worker race test) with live SSE status sync across web and Android.
+- **Zero-Trust Security & FinOps:** Timing-safe HMAC PINs, BadUSB quarantine, SHA-256 `CustodyLog` audit trail, and integer-paise Indian Customs duty calculation (**39 Vitest + 24 Jest** tests passing).
 
 ---
 
-### 2. [Remote Trackpad & Gamepad Pro](https://github.com/AgrShubham/Remote-trackpad-app) — Sub-Millisecond Wireless Peripheral
-> *Driverless UDP peripheral ecosystem turning an Android phone into a precision PC trackpad, 3-layout console gamepad & mechanical keyboard.*
+### 3. [Shree Mewa](https://shree-mewa.vercel.app) — Commercial Luxury Gifting Store
+> *Production e-commerce boutique built with **React 19**, **TypeScript 5.8**, **Tailwind CSS v4**, and **Vite 6**.*
 
-[![Repository](https://img.shields.io/badge/GitHub-Remote--trackpad--app-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AgrShubham/Remote-trackpad-app)
-[![Windows Server](https://img.shields.io/badge/Windows_Server-v1.0.0_EXE-0078D4?style=flat-square&logo=windows&logoColor=white)](https://github.com/AgrShubham/Remote-trackpad-app/releases/download/v1.0.0/RemoteMouseServer.exe)
-[![Android App](https://img.shields.io/badge/Android_App-v1.0.0_APK-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/AgrShubham/Remote-trackpad-app/releases/download/v1.0.0/app-release.apk)
-![UDP Latency](https://img.shields.io/badge/UDP_Latency-%3C1ms-10b981?style=flat-square)
-![Win32](https://img.shields.io/badge/OS_API-Win32_SendInput-0284c7?style=flat-square)
+[![Live Site](https://img.shields.io/badge/Live_Site-shree--mewa.vercel.app-2ea44f?style=flat-square&logo=vercel&logoColor=white)](https://shree-mewa.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-ShreeMewa-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AgrShubham/ShreeMewa)
 
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <a href="https://github.com/AgrShubham/Remote-trackpad-app"><img src="https://raw.githubusercontent.com/AgrShubham/Remote-trackpad-app/main/assets/trackpad_preview.jpeg" width="100%" alt="Precision Glass Trackpad" /></a><br/>
-      <b>Precision Trackpad</b><br/><sub>0.1px deadband &amp; ballistics</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/AgrShubham/Remote-trackpad-app"><img src="https://raw.githubusercontent.com/AgrShubham/Remote-trackpad-app/main/assets/gamepad_arc_preview.jpeg" width="100%" alt="Arc Console Gamepad" /></a><br/>
-      <b>Console Gamepad</b><br/><sub>Arc, Xbox &amp; PlayStation layouts</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/AgrShubham/Remote-trackpad-app"><img src="https://raw.githubusercontent.com/AgrShubham/Remote-trackpad-app/main/assets/keyboard_landscape_preview.jpeg" width="100%" alt="Mechanical Keyboard" /></a><br/>
-      <b>Mechanical Keyboard</b><br/><sub>3D bevel keycaps &amp; LED states</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://github.com/AgrShubham/Remote-trackpad-app"><img src="https://raw.githubusercontent.com/AgrShubham/Remote-trackpad-app/main/assets/media_remote_preview.jpeg" width="100%" alt="Hifi Media Remote" /></a><br/>
-      <b>Hifi Media Deck</b><br/><sub>Touch scrubber &amp; video controls</sub>
-    </td>
-  </tr>
-</table>
-
-- **Sub-Millisecond UDP Pipeline:** Streams cursor vectors via **Port 5002** UDP datagrams directly into Windows `user32.dll` `SendInput` (`<1ms` execution), eliminating TCP head-of-line blocking alongside **Port 5001** Wi-Fi radar auto-discovery.
-- **Kinetic Ballistics & Driverless Daemon:** Smooth velocity curve `v_smooth = v_raw * (1.0 + min(2.5, v_raw * 0.6))` with `0.1px` deadband filtering, running inside a 27.5MB standalone Windows tray server with zero kernel drivers (`Python 3.11 • React Native • TypeScript • Win32 API`).
+- **WhatsApp Concierge Checkout:** Replaced high-ticket (`₹25,000+`) cart drop-off with pre-filled WhatsApp order links, offline `@media print` lookbook exports, and `React.lazy` code splitting.
 
 ---
 
-### 3. [Shree Mewa](https://shree-mewa.vercel.app) — Commercial Boutique & Gifting Platform
-> *Production e-commerce platform replacing high-ticket checkout drop-off with a state-driven WhatsApp Concierge pipeline.*
+### 4. More Builds
 
-[![Live Boutique](https://img.shields.io/badge/Live_Boutique-shree--mewa.vercel.app-2ea44f?style=flat-square&logo=vercel&logoColor=white)](https://shree-mewa.vercel.app)
-[![Repository](https://img.shields.io/badge/GitHub-ShreeMewa-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/AgrShubham/ShreeMewa)
-![React 19](https://img.shields.io/badge/React-19.0-61dafb?style=flat-square&logo=react&logoColor=black)
-![TypeScript 5.8](https://img.shields.io/badge/TypeScript-5.8-3178c6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind v4](https://img.shields.io/badge/Tailwind_CSS-v4-38bdf8?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite 6](https://img.shields.io/badge/Vite-6-646cff?style=flat-square&logo=vite&logoColor=white)
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://shree-mewa.vercel.app"><img src="https://raw.githubusercontent.com/AgrShubham/ShreeMewa/main/public/assets/gifting/royal-wooden-chest.jpg" width="100%" alt="Royal Keepsake Chest" /></a><br/>
-      <b>Royal Keepsake Chest</b><br/><sub>Teakwood heirloom suite</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://shree-mewa.vercel.app"><img src="https://raw.githubusercontent.com/AgrShubham/ShreeMewa/main/public/assets/gifting/imperial-velvet-box.jpg" width="100%" alt="Imperial Velvet Suite" /></a><br/>
-      <b>Imperial Velvet Suite</b><br/><sub>24K gold foil rigid gift box</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://shree-mewa.vercel.app"><img src="https://raw.githubusercontent.com/AgrShubham/ShreeMewa/main/public/assets/gifting/trousseau-hamper.jpg" width="100%" alt="Shubh Vivah Hamper" /></a><br/>
-      <b>Shubh Vivah Hamper</b><br/><sub>Handcrafted bridal platter</sub>
-    </td>
-  </tr>
-</table>
-
-- **WhatsApp Concierge & Lookbook Engine:** Eliminated cart abandonment on bespoke orders (`₹25,000+`) by encoding pack weights, delivery tiers, and notes directly into WhatsApp inquiry links; added offline `@media print` PDF lookbook exports, `React.lazy` splitting, and Schema.org JSON-LD SEO.
-
----
-
-### 4. More Engineering Builds
-
-| Project | Key Engineering Highlights | Stack & Links |
+| Project | Summary | Stack & Links |
 | :--- | :--- | :--- |
-| **💳 [MiniLedger](https://github.com/AgrShubham/MiniLedger)** | Fintech loan ledger API & Expo mobile app built with integer minor-unit storage (`amountMinor`) + SQL aggregates, date-only `@db.Date` overdue invariant, atomic `updateMany` returning `409 ALREADY_REPAID`, HMAC-SHA256 OTP + JWT (`SecureStore`), UUID-sanitized Multer receipts & Jest/Supertest suite. | `Node 20` · `Express` · `PostgreSQL 16` · `Prisma` · `Expo` · `TanStack Query` · `Zod`<br/>[**Repository ↗**](https://github.com/AgrShubham/MiniLedger) |
-| **🌐 [Remote Trackpad Web](https://github.com/AgrShubham/Remote_trackpad_web)** | Zero-install browser trackpad, dual-layout gamepad & TKL keyboard; twin-oscillator **Web Audio API** (`1750Hz` snap + `220Hz` clack) bypassing iOS Safari vibration restriction, plus `requestAnimationFrame` delta batching cutting WebSocket traffic by **40%** at 60fps. | `Python` · `Flask` · `Socket.IO` · `Web Audio API` · `Pynput`<br/>[**Repository ↗**](https://github.com/AgrShubham/Remote_trackpad_web) |
-| **✨ [Interactive Portfolio](https://shubham-agrawal-portfolio.vercel.app/)** | Dual-mode engineering portfolio featuring a custom 60fps HTML5 Canvas coordinate grid with spring-damped spotlight & click shockwaves, integrated ATS PDF modal, and automated headless Puppeteer verification across 6 viewports (`0px` overflow). | `React 19` · `TypeScript 5.8` · `Tailwind CSS v4` · `Vite 6`<br/>[**Live Site ↗**](https://shubham-agrawal-portfolio.vercel.app/) · [**Source ↗**](https://github.com/AgrShubham/shubham-agrawal-portfolio) |
+| **💳 [MiniLedger](https://github.com/AgrShubham/MiniLedger)** | Fintech loan ledger API & Expo app with integer-minor-unit SQL totals, atomic `409` repayment guard, and JWT/OTP auth. | `Node.js` · `PostgreSQL` · `Prisma` · `Expo`<br/>[**Repo ↗**](https://github.com/AgrShubham/MiniLedger) |
+| **🌐 [Remote Trackpad Web](https://github.com/AgrShubham/Remote_trackpad_web)** | Zero-install mobile browser trackpad, gamepad & keyboard using Web Audio API click synthesis and 60fps `rAF` batching. | `Python` · `Flask` · `Socket.IO` · `Web Audio`<br/>[**Repo ↗**](https://github.com/AgrShubham/Remote_trackpad_web) |
+| **✨ [Interactive Portfolio](https://shubham-agrawal-portfolio.vercel.app/)** | Dual-mode developer portfolio with a 60fps HTML5 Canvas grid and built-in ATS resume viewer. | `React 19` · `TypeScript` · `Tailwind v4`<br/>[**Live ↗**](https://shubham-agrawal-portfolio.vercel.app/) · [**Source ↗**](https://github.com/AgrShubham/shubham-agrawal-portfolio) |
 
 ---
 
