@@ -194,8 +194,8 @@ flowchart LR
 ## 💼 Experience, Education & Verified Credentials
 
 - **Frontend Web Development Intern — Amnesea** *(May 2023 – Jul 2023)*: Built 15+ modular React & Tailwind CSS components, integrated RESTful APIs with error boundaries, and reduced initial page-load latency by **~35%** (audited via Google Lighthouse).
-- **B.Tech in Computer Science & Engineering** *(2021 – 2025)* — IES, IPS Academy, Indore • 🏆 **2nd Position (Runner-up)**, *Udaan 2024 CSI National Project Exhibition*.
-- **Verified Certifications:** [AWS Academy Cloud Foundations](https://www.credly.com/go/1mNIxVxM) • [AWS Academy Machine Learning Foundations](https://www.credly.com/go/olUPF91W) • **React.js Essential Training** & **Learning Git and GitHub** *(LinkedIn Learning)*.
+- **B.Tech in Computer Science & Engineering** *(2021 – 2025)* — IES, IPS Academy, Indore • 🏆 [**2nd Position (Runner-up)**, *Udaan 2024 CSI National Project Exhibition*](https://drive.google.com/file/d/1cZ3wzqKVKBZ4E6DQ4UGW1C-OBbarSnfJ/view?usp=sharing).
+- **Verified Certifications:** [AWS Academy Cloud Foundations](https://www.credly.com/go/1mNIxVxM) • [AWS Academy Machine Learning Foundations](https://www.credly.com/go/olUPF91W) • [React.js Essential Training](https://www.linkedin.com/learning/certificates/Adr69Q9vQcdM1iv-WezQ_t6Jqg4c) & **Learning Git and GitHub** *(LinkedIn Learning)*.
 
 <div align="center">
   <sub>© Shubham Agrawal • <a href="https://shubham-agrawal-portfolio.vercel.app/">Portfolio</a> • <a href="https://linkedin.com/in/shubham-agrawal-dev">LinkedIn</a> • <a href="mailto:shubhamagrawal.code@gmail.com">shubhamagrawal.code@gmail.com</a></sub>
